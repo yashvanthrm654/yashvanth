@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/ed49c968-2227-434d-8cc7-0dd4919d19d7
+**URL**: https://github.dev/projects/ed49c968-2227-434d-8cc7-0dd4919d19d7
 
 ## How can I edit this code?
 
@@ -72,3 +72,4 @@ To connect a domain, navigate to Project > Settings > Domains and click Connect 
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
 "# resume-portfolio" 
+
